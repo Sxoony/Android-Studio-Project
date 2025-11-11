@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Settings">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Settings"
+        android:id="@+id/txtSettings"
+        android:padding="8dp"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:textAlignment="center"
+        android:background="@color/design_default_color_primary_variant"
+        android:textColor="@color/white"
+
+        />
+    <Switch
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+android:verticalScrollbarPosition="defaultPosition"
+        app:layout_constraintBaseline_toBaselineOf="parent"
+        android:id="@+id/switchLightMode"
+        android:text="Switch Light Modes"
+        android:layout_below="@id/txtSettings"
+        />
+    <Switch
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+       android:layout_below="@id/switchLightMode"
+        android:id="@+id/switchMusicToggle"
+        android:text="Toggle Background Music"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="Go Back To Dashboard"
+        android:id="@+id/btnSettingsToDash"
+        />
+</RelativeLayout>

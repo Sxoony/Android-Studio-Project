@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Memories">
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Your Memories"
+      android:id="@+id/txtMemories"
+      android:padding="8dp"
+      android:textStyle="bold"
+      android:textSize="22sp"
+      android:textAlignment="center"
+      android:background="@color/design_default_color_primary_variant"
+      android:textColor="@color/white"
+
+      />
+  <Spinner
+      android:layout_width="match_parent"
+      android:layout_height="48dp"
+     android:id="@+id/spnMemory"
+      android:layout_below="@id/txtMemories"
+      />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtMemNotes"
+        android:layout_below="@id/spnMemory"
+        />
+  <ImageView
+      android:id="@+id/imgMemory"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:adjustViewBounds="true"
+      android:scaleType="centerCrop"
+      android:layout_below="@id/btnStop"
+      android:layout_above="@id/btnCreateMemToGallery"
+      android:contentDescription="Memory Image"/>
+
+
+  <Button
+        android:layout_width="125dp"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:id="@+id/btnPlay"
+        android:text="Play"
+
+        />
+    <Button
+        android:layout_width="125dp"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:id="@+id/btnPause"
+        android:layout_toRightOf="@id/btnPlay"
+        android:text="Pause"
+        />
+
+    <Button
+        android:layout_width="125dp"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/btnPause"
+        android:id="@+id/btnStop"
+        android:text="Stop"
+        />
+
+
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="Go To Gallery"
+        android:id="@+id/btnCreateMemToGallery"
+        />
+
+
+</RelativeLayout>

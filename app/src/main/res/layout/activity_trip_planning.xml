@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".TripPlanning">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plan your Trip"
+        android:id="@+id/txtTripPlanning"
+        android:padding="8dp"
+        android:textStyle="bold"
+        android:textSize="22sp"
+       android:textAlignment="center"
+        android:background="@color/design_default_color_primary_variant"
+        android:textColor="@color/white"
+
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edtPlanningDestination"
+        android:hint="Destination"
+        android:layout_below="@id/txtTripPlanning"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/dateButton"
+        android:layout_centerVertical="true"
+        android:text="Selet Start and End Date"
+        />
+
+<Spinner
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:id="@+id/spnActivity"
+
+    android:layout_below="@id/edtNotes"
+    />
+<EditText
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/edtPlanningExpenses"
+    android:hint="Extra Expenses"
+    android:layout_below="@id/edtPlanningDestination"
+    />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/edtPlanningExpenses"
+        android:hint="Notes of All Extra Expenses"
+        android:id="@+id/edtNotes"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtPlanningBudget"
+        android:layout_above="@id/btnGoToBudgetSummary"
+        android:text="Total Expenses: "
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnGoToBudgetSummary"
+        android:text="Go To Budget Summary"
+        android:layout_alignParentBottom="true"
+        />
+</RelativeLayout>

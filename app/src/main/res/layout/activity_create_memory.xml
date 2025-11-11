@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CreateMemory">
+   <TextView
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Create Your Memory"
+       android:id="@+id/txtCreateMemory"
+       android:padding="8dp"
+       android:textStyle="bold"
+       android:textSize="22sp"
+       android:textAlignment="center"
+       android:background="@color/design_default_color_primary_variant"
+       android:textColor="@color/white"
+
+       />
+ <EditText
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:hint="Memory Title"
+     android:id="@+id/edtCreateMemoryTitle"
+     android:layout_below="@id/txtCreateMemory"
+     />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edtMemoryNote"
+        android:hint="Memory Notes"
+        android:layout_below="@id/edtCreateMemoryTitle"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload Image"
+        android:id="@+id/btnCreateMemoryUploadImage"
+        android:layout_below="@id/edtMemoryNote"
+        />
+    <DatePicker
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnCreateMemoryUploadImage"
+        android:id="@+id/dateCreateMemory"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="Create Memory"
+        android:id="@+id/btnCreateMemory"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dateCreateMemory"
+        android:text="Pick Audio"
+        android:id="@+id/btnPickAudio"
+        />
+</RelativeLayout>

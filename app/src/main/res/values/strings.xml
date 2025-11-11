@@ -1,0 +1,12 @@
+<resources>
+    <string-array name="Activities">
+        <item>Select an Activity</item>
+        <item>Hiking</item>
+        <item>Skiing</item>
+        <item>Camping</item>
+        <item>Dining</item>
+        <item>Entertainment</item>
+        <item>Swimming</item>
+    </string-array>
+
+</resources>

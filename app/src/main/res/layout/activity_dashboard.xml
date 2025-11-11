@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ActivityDashboard"
+    android:orientation="vertical">
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:id="@+id/txtDash"
+    android:text="Welcome to the Main Activity Dashboard!"
+    android:textStyle="bold"
+    android:textSize="20dp"
+    android:textAlignment="center"
+
+    />
+
+
+    <Button
+        android:id="@+id/btnTrip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:text="Plan Trip"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Trip History"
+        android:id="@+id/btnTripHistory"
+        android:layout_below="@id/btnTrip"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnTripHistory"
+        android:id="@+id/btnGallery"
+        android:text="View Gallery"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnGallery"
+        android:id="@+id/btnMemory"
+        android:text="Create Memory"
+        />
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Settings"
+        android:id="@+id/btnSettings"
+        android:layout_below="@id/btnMemoryView"
+        />
+<Button
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="View Memories"
+    android:id="@+id/btnMemoryView"
+    android:layout_below="@id/btnMemory"
+    />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnDashboardLogout"
+        android:text="Log Out"
+        android:layout_alignParentBottom="true"
+        />
+</RelativeLayout>
